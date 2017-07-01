@@ -2,7 +2,7 @@
 
 Setup your network for use on the guest OS.
 
-1. Open Hyper-V from the start menu
+1. Open Hyper-V Manager from the start menu
 2. Click on **Virtual Switch Manager** in left hand menu
 3. Click on **New Virtual Network Switch**
 
