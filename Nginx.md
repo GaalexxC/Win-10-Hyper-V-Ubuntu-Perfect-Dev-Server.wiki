@@ -4,6 +4,8 @@
 
 - Add the repo sources and grab the signing key for NGINX
 
+`sudo su`
+
 `nano /etc/apt/sources.list`
 
 - at the bottom add:
@@ -25,3 +27,5 @@
 - Check Version
 
 `nginx -V`
+
+## Create Necessary Directories
