@@ -14,7 +14,7 @@ TADA!
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/ssh2.PNG?raw=true)
 
-- Now we need to make a few edits so the sudo user has root privileges.
+- Now we need to make a few edits so the sudo user has root (superuser) privileges.
 1. Run the following commands
 `sudo su`
 - Enter your password
