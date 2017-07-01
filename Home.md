@@ -10,9 +10,11 @@ You are free to install and OS you choose and any software need to achieve your 
 - Some important information before you start
 
 1. Hyper-V on Windows 10
+
 https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v
 
 2 Supported OS's for Gen 1 and Gen 2 installs
+
 https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v#BKMK_Windows
 
 
