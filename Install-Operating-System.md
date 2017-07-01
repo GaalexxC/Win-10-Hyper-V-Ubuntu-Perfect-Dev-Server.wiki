@@ -61,3 +61,11 @@
 10. Finish and Write changes to disk...
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS10.PNG?raw=true)
+
+- System will now install. You will be prompted if you need to setup an HTTP Proxy (leave blank continue) unless you need it.
+- No automatic updates
+- Install software: all you need is the **Open SSH server** so you can access via ssh. Keep system utilities checked.
+- It seems that this is the only OS..... Yes
+- Finish setup
+
+**Your Ubunut server is setup and will reboot automatically**
