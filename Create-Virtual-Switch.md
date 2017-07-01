@@ -1,6 +1,6 @@
 ## Creating your Virtual Switch
 
-This is an easy process to setup your network for use on the guest OS. One we will setup our Virtual Switch and Two create the actual container.
+Setup your network for use on the guest OS.
 
 1. Open Hyper-V from the start menu
 2. Click on **Virtual Switch Manager** in left hand menu
