@@ -3,7 +3,7 @@
 ## Note
 
 This tutorial will setup Hyper-V Container, Ubuntu Server 16.04.2, and a full fledged PHP 7 development environment.
-You are free to install and OS you choose and any software need to achieve your applications goals.
+You are free to install any OS you choose (Hyper-V compatible) and any software need to achieve your applications goals.
 
 - Some important information before you start
 
