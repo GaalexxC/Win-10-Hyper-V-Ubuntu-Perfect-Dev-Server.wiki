@@ -35,7 +35,7 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS5.PNG?raw=true)
 
 1. Create New Partition
-2. **20GB (Important you must allow for 20GB for the root, going lower can be dangerous once your server begins to get populated by more programs and files. (This is the absolute minimum for a efficient server under Ubuntu) Dont let anyone tell you different I have installed  thousands of servers in 12 data centers across 4 continents and I have seen the problems that can happen so make sure there is ample space you don't want to have partition issues and lose data.**
+2. **20GB (Important you must allow for 20GB for the root, going lower can be dangerous once your server begins to get populated by more programs and files. (This is the absolute minimum for a efficient server under Ubuntu) Dont let anyone tell you different I have installed hundreds of servers in 12 data centers across 4 continents and I have seen the problems that can happen so make sure there is ample space you don't want to have partition issues and lose data.**
 3. Primary
 4. At Beginning
 5. Choose root / for mount point - EXT4 file system - Label sda2 - You can choose other options for mount options but default is fine can always be changed later if need be. So except for the format partition( I am reinstalling the OS for this tutorial) it would look something like this
@@ -57,7 +57,8 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS8.PNG?raw=true)
 
-9. And finally the rest for /home or whatever you want to use for your application/user path. I use the standard /home/$USER/public_html structure. But if you want say /var/www then you should partition accordingly.
+9. And finally the rest for /home or whatever you want to use for your application/user path. I use the standard /home/$USER/public_html structure. But if you want say /var/www then you should partition accordingly by upping the root (/) partition.
+
 -  Choose /home for mount point - EXT4 file system - Label sda4
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS9.PNG?raw=true)
