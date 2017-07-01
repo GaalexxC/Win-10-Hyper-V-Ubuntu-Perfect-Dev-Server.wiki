@@ -3,7 +3,7 @@
 Setup your network for use on the guest OS.
 
 1. Open Hyper-V Manager from the start menu
-2. Click on **Virtual Switch Manager** in left hand menu
+2. Click on **Virtual Switch Manager** in right hand menu
 3. Click on **New Virtual Network Switch**
 
 ![New Virtual Network Switch](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/vswitch1.PNG?raw=true)
