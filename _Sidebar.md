@@ -8,6 +8,6 @@
 ## Install Options
 - [Auto Install](https://github.com/GaryCornell/nginxubuntu-php7)
 - [Manual Install](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Manual-Install)
-- [Custom Compile](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Custom Compile)
+- [Custom Compile](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Custom-Compile)
 
 
