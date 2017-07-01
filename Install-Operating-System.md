@@ -69,3 +69,5 @@
 - Finish setup
 
 **Your Ubunut server is setup and will reboot automatically**
+
+We can move on to Login to Server...
