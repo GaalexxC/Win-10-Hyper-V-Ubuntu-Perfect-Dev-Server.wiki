@@ -23,7 +23,7 @@ https://www.ubuntu.com/download/server
 
 - For more info on Generation see [Generation 1 or 2 virtual machine in Hyper-V](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v)
 
--If you're not sure choose generation 1, its really not going to make a difference just a booting preference.
+- If you're not sure choose generation 1, its really not going to make a difference just a booting preference.
 
 3. Choose your memory allotment. I will choose 1024 mb (1gb) and check use dynamic memory for this virtual machine. This will pull more memory if needed on the fly. If you have a resource intensive application and the memory to spare feel free to up the anti either way you shouldn't have memory issues unless your machine is memory starved or you run dozens of applications simultaneously which I do and I have never had an issue so shouldn't be a problem for the majority.
 
