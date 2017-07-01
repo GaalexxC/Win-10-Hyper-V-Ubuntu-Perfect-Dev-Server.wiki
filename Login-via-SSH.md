@@ -56,6 +56,8 @@ TADA!
 
 `service ssh reload`
 
-These are simple but very good security practices that should also be applied to a production server that make a big differece. Never use the default ports for SSH or FTP, since its a local server you don't necessarily have to make these changes but I suggest getting in the habit of good security practices.
+These are simple but very good security practices that should also be applied to a production server that make a big difference. Never use the default ports for SSH or FTP, since its a local server you don't necessarily have to make these changes but I suggest getting in the habit of good security practices.
+
+### Now open a new SSH window but don't close the current one just yet. Add in the new port for this server and try to connect, if all goes well you can now close the old window as you are now logged in over the new port which is what you will use for now on.
 
 We can move on to [Install Software...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Install-Software)
