@@ -13,4 +13,4 @@ You are free to install and OS you choose and any software need to achieve your 
 
 2. [Supported OS's for Gen 1 and Gen 2 installs](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v#BKMK_Windows)
 
-
+2. [Remotely Manage Hyper-V](https://technet.microsoft.com/en-us/library/dn632582(v=ws.11).aspx)
