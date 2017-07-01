@@ -5,8 +5,8 @@
 - There are three options
 
 1. [Use my bash script that does the entire setup automatically and also sets up new users, domain, configs, and directories](https://github.com/GaryCornell/nginxubuntu-php7)
-2. [Manually install the required software via apt](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Install-Software)
-3. [Custom compile the software you need like Nginx](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Install-Software)
+2. [Manually install the required software via apt](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Manual-Install)
+3. [Custom compile the software you need like Nginx](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Custom-Compile)
 ### First lets update the server I am sure you see that there are over 150 packages that need updating as well as grabbing the latest Kernel. This step can be skipped if using my bash script which will take care of this as well
 
 - You can sudu the newuser to do this but for system software using root is best sudo su to root
