@@ -1,3 +1,5 @@
+## Nginx Manual Install
+
 - Lets start with the web server Nginx, we will use the latest mainline version
 
 - Add the repo sources and grab the signing key for NGINX
