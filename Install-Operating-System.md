@@ -70,4 +70,4 @@
 
 **Your Ubunut server is setup and will reboot automatically**
 
-We can move on to Login to Server...
+We can move on to [Login to Server...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Login-via-SSH)
