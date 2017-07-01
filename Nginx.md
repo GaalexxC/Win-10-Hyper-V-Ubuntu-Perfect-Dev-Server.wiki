@@ -1,6 +1,6 @@
 - Lets start with the web server Nginx, we will use the latest mainline version
 
-1. Add the repo sources and grab the signing key for NGINX
+- Add the repo sources and grab the signing key for NGINX
 
 `nano /etc/apt/sources.list`
 
