@@ -13,6 +13,8 @@ This is an easy 2 step process. One we will setup our Virtual Switch and Two cre
 
 ![Create Virtual Switch](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/vswitch2.PNG?raw=true)
 
-Now we will use this to connect to internet and make sure Ubuntu can access the web to download software and update. to see more information on virtual switching in Hyper-V 
+Now we will use this to connect to internet and make sure Ubuntu can access the web to download software and update.
+
+For more information on virtual switching in Hyper-V 
 - [Create a virtual network](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/connect-to-network)
 
