@@ -1,4 +1,4 @@
-## Win 10 Hyper-V / Ubuntu 16.x Perfect Dev Server
+## Enable Hyper-V on Windows 10
 
 The first step is to make sure Hyper-V is enabled on your Windows 10 machine.
 
