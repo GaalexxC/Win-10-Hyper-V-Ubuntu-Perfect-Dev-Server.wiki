@@ -2,6 +2,9 @@
 
 - We are just going to setup a standard container, there are lots of options you can deal with later if you want but for times sake we just want to get setup and online asap.
 
+- Before we start grab your OS image we will need it later down the page, save it to your main drive. We are using Ubuntu Server 16.04x
+https://www.ubuntu.com/download/server
+
 1. From top left menu choose >> action >> new >> virtual machine
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/vmachine1.PNG?raw=true)
