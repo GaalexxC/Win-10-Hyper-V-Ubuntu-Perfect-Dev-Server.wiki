@@ -2,7 +2,7 @@
 
 - Ok now the easy part, install your OS. We are installing Ubuntu Server 16.04.2
 
-1. In the Hyper-V Manager your newly created virtual container will be in the off position, simply right click and choose start. This will boot up the server into the Ubuntu image file and start the install. In my case its **LaravelTest**
+1. In the Hyper-V Manager your newly created virtual container will be in the off position, simply right click and choose start. This will boot up the server into the Ubuntu image file and start the install.
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS1.PNG?raw=true)
 
