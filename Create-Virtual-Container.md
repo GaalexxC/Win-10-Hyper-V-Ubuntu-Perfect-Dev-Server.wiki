@@ -45,4 +45,4 @@ https://www.ubuntu.com/download/server
 
 7. Click Next to see the summary and then finish to set it all up.
 
-We can move on to Install OS...
+We can move on to [Install OS...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Install-Operating-System)
