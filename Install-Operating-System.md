@@ -1,6 +1,6 @@
 ## Install Ubuntu 16.04.2 Server
 
-- Ok now the easy part, install your OS. We are installing Ubuntu Server 16.04.2
+- Ok now the easy part :>, install your OS. We are installing Ubuntu Server 16.04.2
 
 1. In the Hyper-V Manager your newly created virtual container will be in the off position, simply right click and choose start. This will boot up the server into the Ubuntu image file and start the install.
 
