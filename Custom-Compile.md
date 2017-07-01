@@ -63,7 +63,7 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 - Insert the following
 
-
+https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/configs/nginx.service
 
 `chmod 0644 /lib/systemd/system/nginx.service`
 
