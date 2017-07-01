@@ -41,3 +41,5 @@
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/vmachine6.PNG?raw=true)
 
 7. Click Next to see the summary ad then finish to set it all up.
+
+We can move on to Install OS...
