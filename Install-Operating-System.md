@@ -17,14 +17,14 @@
 - Choose install Ubuntu Server
 - Choose keyboard settings, if its English/US then just click away for defaults. For the most part all the defaults are fine.
 - Network will be configured automatically using the Virtual Switch we created earlier
-- Add a hostname. Now this is IMPORTANT! This will be they name you access your site in browser, SSH, and FTP. I am using "testserver" for this example. So I can access my site via http://testserver:8080 and the host for SSH and FTP will be testserver
+- Add a hostname. Now this is IMPORTANT! This will be the name you access your site in browser, SSH, and FTP. I am using "testserver" for this example. So I can access my site via http://testserver:8080 and the host for SSH and FTP will be testserver
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS4.PNG?raw=true)
 
 - Choose sudo username and password
 - Encrypt home directory, I selected no cause Im not concerned about access. Your choice but its not important unless you feel your files are in danger of being stolen...lol
 - Choose your location
-- partitioning. You can use a guided, raid or any of the other options there but I always do my partitioning manually this way I know whats what so to speak. You may want to create multiple partitions for different user roots or whatever your needs are but I am going to do a standard partition for root, swap, boot, and home thats all you need to runa  full fledged server. If using the UEFI boot you will need to create and additional partition for this.
+- partitioning. You can use a guided, raid or any of the other options there but I always do my partitioning manually this way I know whats what so to speak. You may want to create multiple partitions for different user roots or whatever your needs are but I am going to do a standard partition for root, swap, boot, and home thats all you need to run a full fledged server. If using the UEFI boot you will need to create and additional partition for this.
 
 ## Partitioning
 
