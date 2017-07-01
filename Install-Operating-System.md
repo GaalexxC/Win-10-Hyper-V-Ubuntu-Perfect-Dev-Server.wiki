@@ -53,7 +53,7 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 
 8. /boot partition used to be good at 120MB in Ubuntu 12 even 14 but now Grub2 has all these new files and configs so in order not to get errors when installing a new kernel we need to up to 250MB to be confident of no errors such as No disk space available. If you make this partition to low you will start pulling out the hair you have left because its a pain in the ass to deal with. So be smart and always allow ample space. 
 
--  Choose /boot for mount point - EXT4 file system - Label sda1 - bootable Flag YES!
+-  Choose /boot for mount point - EXT4 file system - Label sda1 - bootable Flag ON!
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS8.PNG?raw=true)
 
