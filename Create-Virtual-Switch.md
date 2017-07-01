@@ -1,4 +1,4 @@
-## Creating your Hyper-V container
+## Creating your Virtual Switch
 
 This is an easy 2 step process. One we will setup our Virtual Switch and Two create the actual container.
 
