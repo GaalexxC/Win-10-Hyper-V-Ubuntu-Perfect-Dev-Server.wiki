@@ -3,7 +3,7 @@
 - Great now you can close the console window and Hyper-V manager window. We are now going to access our server via SSH. Whatever client you use IE Putty, WinSCP, Penguinet etc we can now access our fully functional Ubuntu server on Windows 10.
 
 1. In your SSH client settings:
-- Host testserver (The hostname you applied during OS install)
+- Host 'hostname' (The hostname you applied during OS install)
 2. The username you created
 3. Password you created
 4. Port 22 for now
