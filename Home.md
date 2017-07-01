@@ -1,3 +1,18 @@
 ## Win 10 Hyper-V / Ubuntu 16.x Perfect Dev Server
 
-So get your coffee mug filled and we are ready to go so lets get started. Click on the Getting Started link in menu.
+Get your coffee mug filled and lets get started. Click on the Getting Started link in menu.
+
+## Note
+
+This tutorial will setup Hyper-V Container, Ubuntu Server 16.04.2, and a full fledged PHP 7 development environment.
+You are free to install and OS you choose and any software need to achieve your applications goals.
+
+- Some important information before you start
+
+1. Hyper-V on Windows 10
+https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v
+
+2 Supported OS's for Gen 1 and Gen 2 installs
+https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v#BKMK_Windows
+
+
