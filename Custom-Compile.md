@@ -41,7 +41,7 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `cd nginx-1.13.2/`
 
-## Configure
+## Configure & Build
 
 - The following configuration will suit most needs but if you have other modules you want to include or custom paths feel free to add them. Most important is path to OpenSSL source and http2 module
 
