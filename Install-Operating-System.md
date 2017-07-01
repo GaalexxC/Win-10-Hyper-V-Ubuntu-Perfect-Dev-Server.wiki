@@ -24,9 +24,11 @@
 - Choose sudo username and password
 - Encrypt home directory, I selected no cause Im not concerned about access. Your choice but its not important unless you feel your files are in danger of being stolen...lol
 - Choose your location
-- partitioning. You can use a guided, raid or any of the other options there but I always do my partitioning manually this way I know whats what so to speak. You may want to create multiple partitions for different user roots or whatever your needs are but I am going to do a standard partition for root, swap, boot, and home thats all you need to run a full fledged server. If using the UEFI boot you will need to create and additional partition for this.
+- partitioning. You can use a guided, raid or any of the other options there but I always do my partitioning manually this way I know whats what so to speak. You may want to create multiple partitions for different user roots or whatever your needs are but I am going to do a standard partition for root, swap, boot, and home thats all you need to run a full fledged server. If using the UEFI boot you will need to create and additional efi partition for this.
 
 ## Partitioning
+
+Note: Im not going to get into Logical partitions, beginning and end and the rest, just giving users a straight forward setup. if you have the experience and know how then feel free to customize your own partitions.
 
 - Choose the Free Space of the selected disk
 
@@ -40,15 +42,17 @@
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS6.PNG?raw=true)
 
-- Click done wetting up partition
+- Click done setting up partition
 
 6. Select the free space again for the next partition
 7. Set your SWAP partition. Personally I always match the SWAP with root size, gets the best performance but you can go lower but be careful not to go to low, I would say half is the absolute bottom for an efficient SWAP partition.
+
 - So 20 GB - Primary - Beginning - use as: SWAP
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS7.PNG?raw=true)
 
-8. /boot partition used to be good at 120MB in Ubuntu 12 even 14 but now Grub2 has all these new files and configs so in order not to get errors when installing a new kernel we need to up to 250MB to be confident of no errors such as No disk space available. If you get to this then you will start pulling the hair you have left. 
+8. /boot partition used to be good at 120MB in Ubuntu 12 even 14 but now Grub2 has all these new files and configs so in order not to get errors when installing a new kernel we need to up to 250MB to be confident of no errors such as No disk space available. If you make this partition to low you will start pulling out the hair you have left because its a pain in the ass to deal with. So be smart and always allow ample space. 
+
 -  Choose /boot for mount point - EXT4 file system - Label sda1 - bootable Flag YES!
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS8.PNG?raw=true)
