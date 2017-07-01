@@ -57,3 +57,5 @@ TADA!
 `service ssh reload`
 
 These are simple but very good security practices that should also be applied to a production server that make a big differece. Never use the default ports for SSH or FTP, since its a local server you don't necessarily have to make these changes but I suggest getting in the habit of good security practices.
+
+We can move on to Install Software...
