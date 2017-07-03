@@ -51,13 +51,13 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `make install`
 
-## Now run the following to check your install
+## Run the following to check your install
 
 `nginx -V`
 
 - You should see the latest version of Nginx compiled with the latest OpenSSL.
 
-## Now create a NGINX systemd service file
+## Create a NGINX systemd service file
 
 `nano /lib/systemd/system/nginx.service`
 
@@ -69,3 +69,30 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `systemctl enable nginx.service`
 
+## Create a NGINX init service file
+
+`nano /etc/init.d/nginx`
+
+- Insert the following
+
+[nginx](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/configs/nginx)
+
+`cd /etc/init.d/`
+
+`sudo chmod u+x nginx`
+
+`update-rc.d nginx defaults`
+
+## Optimized nginx.conf
+
+[nginx.conf](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/configs/nginx.conf)
+
+## Create vhosts.conf
+
+`mkdir /etc/nginx/conf.d`
+
+`nano /etc/nginx/conf.d/vhosts.conf`
+
+- Insert the following
+
+[vhosts.conf](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/configs/vhosts.conf)
