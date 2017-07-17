@@ -12,7 +12,7 @@ I have been compiling Nginx and OpenSSL from source for several years now, its t
 
 ## Grab Latest Sources
 - At the time of this post the latest versions are:
-   - Nginx 1.13.2 [Check for latest version](http://nginx.org/en/download.html)
+   - Nginx 1.13.3 [Check for latest version](http://nginx.org/en/download.html)
    - OpenSSL 1.1.0f [Check for latest version](https://www.openssl.org/source/)
 
 Its a simple and straight forward install and takes about 5-8 minutes or so.
@@ -31,7 +31,7 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `wget https://www.openssl.org/source/openssl-1.1.0f.tar.gz`
 
-`wget http://nginx.org/download/nginx-1.13.2.tar.gz`
+`wget http://nginx.org/download/nginx-1.13.3.tar.gz`
 
 ## Untar and enter Nginx source
 
