@@ -30,6 +30,6 @@
 
 - There are three options
 
-1. [Use my bash script that does the entire setup automatically](https://github.com/GaryCornell/nginxubuntu-php7) (Everyone)
+1. [Use my bash script that does the entire setup automatically](https://github.com/GaryCornell/nginxubuntu-php7) (Beginner-Everyone)
 2. [Manually install the required software via apt](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Manual-Install) (Experienced Users)
 3. [Custom compile the software you need like Nginx](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Custom-Compile) (Advanced Users)
