@@ -37,9 +37,9 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `tar -zxvf openssl-1.1.0f.tar.gz`
 
-`tar -zxvf nginx-1.13.2.tar.gz`
+`tar -zxvf nginx-1.13.3.tar.gz`
 
-`cd nginx-1.13.2/`
+`cd nginx-1.13.3/`
 
 ## Configure & Build
 
