@@ -46,9 +46,9 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 
 6. Select the free space again for the next partition
 7. Set your SWAP partition, Personally I set SWAP above the RAM for better performance. You should provide minimal SWAP depending on your RAM as follows:
-- 2 GB or less = At least double the RAM so Total RAM + 1GB would be optimal
+- 2 GB or less = At least double the RAM so 2x Total RAM + 1GB would be optimal
 - 2 GB to 8 GB = Match plus two so Total RAM + 2GB would be optimal
-- 8 GB to 64 GB = Match lower end plus 2GB on higher end (over 32GB) half RAM + 2Gb  would be optimal
+- 8 GB to 64 GB = Match lower end plus 2GB -- higher end (over 32GB) half RAM + 2Gb  would be optimal
 - 64 GB or more = At least half the RAM plus 2GB - Total RAM / 2 + 2GB would be optimal
 
 I have 32Gb RAM so I will do 16GB + 4GB = 20GB (I like having room on my SWAP for resource intensive applications.
