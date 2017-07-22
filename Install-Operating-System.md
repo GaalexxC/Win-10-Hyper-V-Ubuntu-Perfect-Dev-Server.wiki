@@ -45,9 +45,14 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 - Click done setting up partition
 
 6. Select the free space again for the next partition
-7. Set your SWAP partition. Personally I always match the SWAP with root size, gets the best performance but you can go lower but be careful not to go to low, I would say half is the absolute bottom for an efficient SWAP partition.
+7. Set your SWAP partition, Personally I set SWAP above the RAM for better performance. You should provide minimal SWAP depending on your RAM as follows:
+- 2 GB or less = At least double the RAM so Total RAM + 1GB would be optimal
+- 2 GB to 8 GB = Match plus two so Total RAM + 2GB would be optimal
+- 8 GB to 64 GB = Match lower end plus 2GB on higher end (over 32GB) half RAM + 2Gb  would be optimal
+- 64 GB or more = At least half the RAM plus 2GB - Total RAM / 2 + 2GB would be optimal
 
-- So 20 GB - Primary - Beginning - use as: SWAP
+I have 32Gb RAM so I will do 16GB + 4GB = 20GB (I like having room on my SWAP for resource intensive applications.
+- So Primary - Beginning - use as: SWAP
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/blob/master/screens/OS7.PNG?raw=true)
 
