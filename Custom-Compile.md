@@ -29,17 +29,17 @@ This install MUST be done as root so `sudo su` to your server and lets get start
 
 `cd /opt`
 
-`wget https://www.openssl.org/source/openssl-1.1.0f.tar.gz`
+`wget https://www.openssl.org/source/openssl-1.1.0g.tar.gz`
 
-`wget http://nginx.org/download/nginx-1.13.3.tar.gz`
+`wget http://nginx.org/download/nginx-1.13.6.tar.gz`
 
 ## Untar and enter Nginx source
 
-`tar -zxvf openssl-1.1.0f.tar.gz`
+`tar -zxvf openssl-1.1.0g.tar.gz`
 
-`tar -zxvf nginx-1.13.3.tar.gz`
+`tar -zxvf nginx-1.13.6.tar.gz`
 
-`cd nginx-1.13.3/`
+`cd nginx-1.13.6/`
 
 ## Configure & Build
 
