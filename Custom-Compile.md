@@ -12,8 +12,8 @@ I have been compiling Nginx and OpenSSL from source for several years now, its t
 
 ## Grab Latest Sources
 - At the time of this post the latest versions are:
-   - Nginx 1.13.3 [Check for latest version](http://nginx.org/en/download.html)
-   - OpenSSL 1.1.0f [Check for latest version](https://www.openssl.org/source/)
+   - Nginx 1.13.6 [Check for latest version](http://nginx.org/en/download.html)
+   - OpenSSL 1.1.0g [Check for latest version](https://www.openssl.org/source/)
 
 Its a simple and straight forward install and takes about 5-8 minutes or so.
 
