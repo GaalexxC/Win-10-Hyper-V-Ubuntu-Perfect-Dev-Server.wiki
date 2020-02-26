@@ -1,8 +1,8 @@
-## Win 10 Hyper-V / Ubuntu 16.x Perfect Dev Server
+## Win 10 Hyper-V / Ubuntu Perfect Dev Server
 
 ## Note
 
-This tutorial will setup Hyper-V Container, Ubuntu Server 16.04.2, and a full fledged PHP 7 development environment.
+This tutorial will setup Hyper-V Container, Ubuntu Server 18+, and a full fledged PHP 7 development environment.
 You are free to install any OS you choose (Hyper-V compatible) and any software needed to achieve your applications goals.
 
 - Some important information before you start
