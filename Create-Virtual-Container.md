@@ -39,7 +39,7 @@ https://www.ubuntu.com/download/server
 
 - If you have a virtual drive already you can use this or there is also an option to add a drive later.
 
-6. OS install options. This is where we will add our OS image iso to be booted after completion. I browsed to ubuntu-16.04.2-server-amd64.iso
+6. OS install options. This is where we will add our OS image iso to be booted after completion. I browsed to ubuntu-18+-server-amd64.iso
  
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/blob/master/screens/vmachine6.PNG?raw=true)
 
