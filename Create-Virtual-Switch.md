@@ -18,4 +18,4 @@ Now we will use this to connect to internet and make sure Ubuntu can access the 
 For more information on virtual switching in Hyper-V 
 - [Create a virtual network](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/connect-to-network)
 
-We can move on to [Create Virtual Container...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Create-Virtual-Container)
+We can move on to [Create Virtual Container...](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/wiki/Create-Virtual-Container)
