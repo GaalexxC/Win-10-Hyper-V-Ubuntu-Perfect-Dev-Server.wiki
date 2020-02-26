@@ -61,4 +61,4 @@ These are simple but very good security practices that should also be applied to
 
 ### Now open a new SSH window but don't close the current one just yet. Add in the new port for this server and try to connect, if all goes well you can now close the old window as you are now logged in over the new port which is what you will use from now on.
 
-We can move on to [Install Software...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Install-Software)
+We can move on to [Install Software...](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/wiki/Install-Software)
