@@ -13,4 +13,4 @@ You are free to install any OS you choose (Hyper-V compatible) and any software 
 
 3. [Remotely Manage Hyper-V](https://technet.microsoft.com/en-us/library/dn632582(v=ws.11).aspx)
 
-Get your coffee mug filled and lets get started. [Go to Getting Started...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Getting-Started)
+Get your coffee mug filled and lets get started. [Go to Getting Started...](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/wiki/Getting-Started)
