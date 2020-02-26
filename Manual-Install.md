@@ -7,7 +7,7 @@
 
 - You will need to manually create directories, set permissions and edit configuration files accordingly, its not hard but it is tedious work if you want everything to run as it should. So for beginners it could be a great learning experience or a disaster. The good thing is its very easy to reinstall the OS on Hyper-V and start fresh.
 
-So if you are ready to get your hands dirty then put on a fresh pot of coffee and lets start with installing our [ nginx web server](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Nginx)
+So if you are ready to get your hands dirty then put on a fresh pot of coffee and lets start with installing our [ nginx web server](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/wiki/Nginx)
 
 
 
