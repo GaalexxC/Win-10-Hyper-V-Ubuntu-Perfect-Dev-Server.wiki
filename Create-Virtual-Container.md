@@ -2,7 +2,7 @@
 
 - We are just going to setup a standard container, there are lots of options you can deal with later if you want but for times sake we just want to get setup and online asap.
 
-- Before we start grab your OS image we will need it later down the page, save it to your main drive. We are using Ubuntu Server 16.04x of course you can use the OS of your choice but make sure it is compatible with Hyper-V.
+- Before we start grab your OS image we will need it later down the page, save it to your main drive. We are using Ubuntu Server 18+ of course you can use the OS of your choice but make sure it is compatible with Hyper-V.
 https://www.ubuntu.com/download/server
 
 1. From top left menu choose >> action >> new >> virtual machine
