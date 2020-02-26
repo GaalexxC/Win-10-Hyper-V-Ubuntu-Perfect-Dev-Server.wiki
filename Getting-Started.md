@@ -10,4 +10,4 @@ The first step is to make sure Hyper-V is enabled on your Windows 10 machine.
 
 ![](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/media/enable_role_upd.png)
 
-We can move on to [Create Virtual Switch...](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-16.x-Perfect-Dev-Server/wiki/Create-Virtual-Switch)
+We can move on to [Create Virtual Switch...](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/wiki/Create-Virtual-Switch)
