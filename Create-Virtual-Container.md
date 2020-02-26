@@ -17,7 +17,7 @@ https://www.ubuntu.com/download/server
 - As a rule of thumb I would add the `C:\ProgramData\Microsoft\Windows\Hyper-V\` to your daily backup routine whether using Win 10 File History or another 3rd party backup tool (I use Paragon Hard Disk Manager) it is always important to make backups of all important info and files.
 
 
-3. Specify a Generation. This is simpler then it sounds. For older PCs use Gen 1 as they probably dont support UEFI based firmware, Bios, and Boot. If your machine does support this then you can choose Gen 2 which is fully supported by Ubuntu 16x.
+3. Specify a Generation. This is simpler then it sounds. For older PCs use Gen 1 as they probably dont support UEFI based firmware, Bios, and Boot. If your machine does support this then you can choose Gen 2 which is fully supported by Ubuntu 18+.
 
 ![](https://github.com/GaryCornell/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/blob/master/screens/vmachine2.PNG?raw=true)
 
