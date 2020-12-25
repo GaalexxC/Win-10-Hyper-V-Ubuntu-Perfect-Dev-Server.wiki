@@ -35,7 +35,7 @@ Note: Im not going to get into Logical partitions, beginning and end and the res
 ![](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/blob/master/screens/OS5.PNG?raw=true)
 
 1. Create New Partition
-2. **20GB (Important you must allow for 20GB for the root, going lower can be dangerous once your server begins to get populated by more programs and files. (This is the absolute minimum for a efficient server under Ubuntu) Dont let anyone tell you different I have installed hundreds of servers in 12 data centers across 4 continents and I have seen the problems that can happen so make sure there is ample space you don't want to have partition issues and lose data.**
+2. **30GB (Important you must allow at least for 20GB for the root, going lower can be dangerous once your server begins to get populated by more programs and files. (This is the absolute minimum for a efficient server under Ubuntu) Don't let anyone tell you different I have installed hundreds of servers in 12 data centers across 4 continents and I have seen the problems that can happen so make sure there is ample space you don't want to have partition issues and lose data.**
 3. Primary
 4. At Beginning
 5. Choose root / for mount point - EXT4 file system - Label sda2 - You can choose other options for mount options but default is fine can always be changed later if need be. So except for the format partition (I am reinstalling the OS for this tutorial) it would look something like this
@@ -56,7 +56,7 @@ I have 32Gb RAM so I will do 16GB + 4GB = 20GB (I like having room on my SWAP fo
 
 ![](https://github.com/GaalexxC/Win-10-Hyper-V-Ubuntu-Perfect-Dev-Server/blob/master/screens/OS7.PNG?raw=true)
 
-8. /boot partition used to be good at 120MB in Ubuntu 12 even 14 but now Grub2 has all these new files and configs so in order not to get errors when installing a new kernel we need to up to 250MB to be confident of no errors such as No disk space available. If you make this partition to low you will start pulling out the hair you have left because its a pain in the ass to deal with. So be smart and always allow ample space. 
+8. /boot partition used to be good at 120MB in Ubuntu 12 even 14 but now Grub2 has all these new files and configs so in order not to get errors when installing a new kernel we need to up to 500MB to be confident of no errors such as No disk space available. If you make this partition to low you will start pulling out the hair you have left because its a pain in the ass to deal with. So be smart and always allow ample space. 
 
 -  Choose /boot for mount point - EXT4 file system - Label sda1 - bootable Flag ON!
 
